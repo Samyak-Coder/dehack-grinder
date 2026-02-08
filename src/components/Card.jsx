@@ -1,13 +1,16 @@
 import { Linkedin } from "lucide-react";
 
 export default function SeniorCard({ senior }) {
+  const mail = "example.mail@pilani.bits-pilani.ac.in"
   return (
     <div className="senior-card">
       <div className="senior-card__header">
         <h3 className="senior-card__name">{senior.Name}</h3>
         <span className="senior-card__type">{senior.Type}</span>
       </div>
-
+<p className="senior-card__desc beta">
+        {mail}
+      </p>
       <p className="senior-card__field">
         <strong>{senior.PrimaryField}</strong>
       </p>

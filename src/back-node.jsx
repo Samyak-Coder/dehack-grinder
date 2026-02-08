@@ -38,7 +38,7 @@ function BackNode() {
       setError(null);
 
       try {
-        const res = await fetch("http://localhost:8000/match", {
+        const res = await fetch(`${import.meta.env.VITE_API_URL}/match`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -96,9 +96,9 @@ function BackNode() {
       )}
 
       {matchedIds.length > 0 && (
-        <div className="center-bn">
+        
          <Results filteredSolutions={filteredSeniors} />
-        </div>
+       
       )}
 
     </div>
